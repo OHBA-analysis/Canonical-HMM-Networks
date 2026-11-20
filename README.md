@@ -9,9 +9,9 @@ This repository contains canonical Hidden Markov Models (HMMs) that were pre-tra
 To run the code you need to install:
 
 - The FMRIB Software Library: [FSL](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html).
-- The OSL Dynamics Toolbox: [osl-dynamics](https://osl-dynamics.readthedocs.io/en/latest/install.html). Note, [osl-dynamics](https://osl-dynamics.readthedocs.io/en/latest/install.html) will install [MNE-Python](https://mne.tools/stable/index.html) automatically.
+- The OSL Dynamics Toolbox: [osl-dynamics](https://osl-dynamics.readthedocs.io/en/latest/install/index.html). Note, [osl-dynamics](https://osl-dynamics.readthedocs.io/en/latest/install/index.html) will install [MNE-Python](https://mne.tools/stable/index.html) automatically.
 
-The tutorials are Jupyter Notebooks. Jupyter is not installed with [osl-dynamics](https://osl-dynamics.readthedocs.io/en/latest/install.html), so you need to add it to the `osld` conda environment:
+The tutorials are Jupyter Notebooks. Jupyter is not installed with [osl-dynamics](https://osl-dynamics.readthedocs.io/en/latest/install/index.html), so you need to add it to the `osld` conda environment:
 
 ```
 conda activate osld

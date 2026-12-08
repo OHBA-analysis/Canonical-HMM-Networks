@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use this resource, please cite the paper below."
 title: "Canonical HMM Networks"
 authors:
   - family-names: Gohil
@@ -7,9 +7,27 @@ authors:
   - family-names: Woolrich
     given-names: Mark W.
 repository-code: https://github.com/OHBA-analysis/Canonical-HMM-Networks
-doi: 10.5281/zenodo.17583973
-url: https://zenodo.org/records/17583973
-version: 0.7.1
-date-released: 2026-02-10
 license: MIT
 type: software
+preferred-citation:
+  type: article
+  title: "Canonical Hidden Markov Model Networks for Studying M/EEG"
+  authors:
+    - family-names: Gohil
+      given-names: Chetan
+    - family-names: Huang
+      given-names: Rukuang
+    - family-names: Higgins
+      given-names: Cameron
+    - family-names: van Es
+      given-names: Mats W.
+    - family-names: Quinn
+      given-names: Andrew J.
+    - family-names: Vidaurre
+      given-names: Diego
+    - family-names: Woolrich
+      given-names: Mark W.
+  journal: "Imaging Neuroscience"
+  volume: 4
+  year: 2026
+  doi: 10.1162/IMAG.a.1190

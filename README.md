@@ -102,11 +102,7 @@ There is also a sensor-level canonical HMM available for Elekta MEG. New parcell
 
 ## Citation
 
-If you find this resource useful, please cite the repository:
-
-> **Gohil, C., & Woolrich, M. W. (2026). Canonical HMM Networks (Version 0.7.1) [Computer software]. https://doi.org/10.5281/zenodo.17583973.**
-
-And following papers:
+If you find this resource useful, please cite the following papers:
 
 > **Gohil, C., Huang, R., Higgins, C., van Es, M. W., Quinn, A. J., Vidaurre, D., & Woolrich, M. W. (2026). Canonical Hidden Markov Model Networks for Studying M/EEG. Imaging Neuroscience, 4, IMAG.a.1190.**
 
